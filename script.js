@@ -8,53 +8,55 @@ const rightButton = document.getElementById("scroll-right");
 // my projects
 const projects = [
     {
-        name: "Autonomous Mini Rover",
-        description: "An autonomous robot that detects obstacles and controls its motors using Arduino.",
-        tags: ["Arduino", "C++", "Robotics"],
-        image: null,
-        video: null,
-        github: "https://github.com/jan2547/Autonomous-Mini-Rover"
-    },
-    {
-        name: "SproutFarm",
-        description: "A 2D farming game built with Godot, featuring player movement and an interactive world.",
-        tags: ["Godot", "GDScript"],
-        image: null,
-        video: null,
-        github: "https://github.com/jan2547/SproutFarm-Public"
-    },
-    {
         name: "Sliding Puzzle",
         description: "A C++ sliding puzzle solver using A* search and the Manhattan-distance heuristic.",
         tags: ["C++", "A* Search", "Algorithms"],
-        image: null,
-        video: null,
+        image: "assets/images/slidingPuzzle.png",
+        video: "assets/videos/slidingPuzzle.mov",
         github: "https://github.com/jan2547/slidingPuzzle"
     },
     {
         name: "Minesweeper",
         description: "A C++ Minesweeper project with board generation and solver logic.",
         tags: ["C++", "Game Logic", "Algorithms"],
-        image: null,
-        video: null,
+        image: "assets/images/minesweeper.png",
+        video: "assets/videos/MinesweeperProject.mov",
         github: "https://github.com/jan2547/MineSweeperProject"
     },
     {
-        name: "Jumping Game",
-        description: "....",
-        tags: ["C++"],
-        image: null,
+        name: "Autonomous Mini Rover",
+        description: "An autonomous robot that detects obstacles and controls its motors using Arduino.",
+        tags: ["Arduino", "C++", "Robotics"],
+        image: "assets/images/minirover.jpg",
         video: null,
+        github: "https://github.com/jan2547/Autonomous-Mini-Rover"
+    },
+    {
+        name: "Jumping Game",
+        description: "A C++ endless runner inspired by Chrome Dino, featuring animated characters, randomized obstacles, pixel-perfect collision detection, and increasing difficulty.",
+        tags: ["C++","SFML", "OOP"],
+        image: "assets/images/JumpingGamePic.png",
+        video: "assets/videos/JumpingGame.mp4",
         github: "https://github.com/jan2547/FinalProjectJumpingGame"
     },
     {
-        name: "LC-3 CPU Emulator",
-        description: "coming soon",
-        tags: ["C++"],
-        image: null,
+        name: "SproutFarm",
+        description: "A 2D farming game built with Godot, featuring player movement and an interactive world.",
+        tags: ["Godot", "GDScript"],
+        image: "assets/images/FarmingGame.png",
         video: null,
-        github: "null"
+        github: "https://github.com/jan2547/SproutFarm-Public"
     },
+
+
+    // {
+    //     name: "LC-3 CPU Emulator",
+    //     description: "coming soon",
+    //     tags: ["C++"],
+    //     image: null,
+    //     video: null,
+    //     github: "null"
+    // },
 
 ];
 

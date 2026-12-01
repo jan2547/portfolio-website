@@ -340,8 +340,10 @@ img.project-image {
 
 /* keep videos the same size as images */
 video.project-image {
-    display: block;
-    object-fit: cover;
+        display: block;
+        object-fit: contain;
+        background-color: #202B64;
+
 }
 
 
